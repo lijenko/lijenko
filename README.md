@@ -32,7 +32,7 @@ Coleta vagas de tecnologia em várias fontes (LinkedIn, Gupy, Greenhouse, Ashby,
 cada vaga ao perfil do usuário e avisa pelo Telegram. Uso no dia a dia na minha própria busca de emprego.
 
 - Java 21, Spring Boot, PostgreSQL, Flyway, React, TypeScript
-- Pipeline DevSecOps no GitHub Actions: SAST (Semgrep), SCA (Dependency Review, Trivy, OWASP Dependency-Check),
+- Pipeline DevSecOps no GitHub Actions: SAST (Semgrep), SCA (Dependabot, Dependency Review, Trivy, OWASP Dependency-Check),
   segredos (gitleaks), varredura da imagem (Trivy), DAST (OWASP ZAP) e quality gate que bloqueia o merge
 - Infraestrutura AWS em Terraform validada com Checkov: ECS Fargate, RDS, ALB com WAF, KMS e Secrets Manager
 
