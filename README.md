@@ -49,7 +49,7 @@ PostgreSQL, Redis, PgBouncer, rede privada, TLS, backups automatizados e deploy 
 ### Outros
 - [BankSecure](https://github.com/raquelrleite/banksecure): API REST em Java e Spring Boot com SonarQube no CI (projeto em equipe, F1RST e FIAP)
 - [Eats Better](https://github.com/lijenko/PI_4): app de nutrição em React Native, Node.js, PostgreSQL e Prisma (Projeto Integrador, SENAC)
-- Bot de Telegram em produção para mesa OTC (cotações USDT/BRL e pedidos), Node.js e SQLite em VPS Linux
+- Bot automatizado para Telegram e WhatsApp, com atendimento em grupos, comandos de administração e painel web. Node.js e SQLite em VPS Linux
 - [MTechVR](https://mtechvr.com.br): site com experiência 3D em React Three Fiber
 
 ## Formação e certificações
