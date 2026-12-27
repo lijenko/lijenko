@@ -12,7 +12,7 @@ Aberto a vagas júnior de backend Java e DevOps/DevSecOps, presencial, híbrido 
 - **F1RST Tecnologia (Grupo Santander), 06/2025 a 12/2026.** Desenvolvi em Java uma plataforma interna que
   centraliza os fluxos de QA, integrada ao OpenText Octane e ao GitHub Actions. As automações reduziram atividades de
   dias para menos de 1 hora e ajudaram o time a chegar ao 1º lugar no indicador interno de qualidade.
-- **Freelancer, desde 04/2024.** Desenvolvo e mantenho oito sistemas fiscais em produção para consultorias tributárias,
+- **Freelancer, desde 10/2024.** Desenvolvo e mantenho oito sistemas fiscais em produção para consultorias tributárias,
   do banco de dados ao deploy.
 
 ## Projetos
